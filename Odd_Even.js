@@ -6,4 +6,4 @@ function num(n){
     }
 }
 
-num(5)
+num(6)
