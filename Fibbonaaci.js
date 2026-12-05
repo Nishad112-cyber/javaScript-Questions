@@ -1,7 +1,7 @@
-let n = 10;
+let n = 12;
 
-let a = 0;
-let b = 1;
+let a = 1;
+let b = 2;
 
 for (let i = 0; i < n; i++) {
 
